@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile Card</title>
+
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        background: #f2f2f2;
+    }
+
+    .container{
+        width: 350px;
+        background: white;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        text-align: center;
+    }
+
+    .bluebox{
+        height: 140px;
+        background: linear-gradient(to right, #4a63e7, #6a7dfd);
+        position: relative;
+    }
+
+    .photo img{
+        width: 130px;
+        height: 130px;
+        border-radius: 50%;
+        border: 5px solid white;
+        object-fit: cover;
+        position: absolute;
+        bottom: -60px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .details{
+        margin-top: 80px;
+        padding: 10px;
+    }
+
+    .details h2{
+        font-size: 22px;
+        color: #333;
+    }
+
+    .details p{
+        color: gray;
+        margin-top: 5px;
+    }
+
+    .icons{
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        margin: 20px 0;
+    }
+
+    .inner{
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        border: 1px solid #ddd;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 20px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .inner:hover{
+        background: #4a63e7;
+        color: white;
+    }
+
+    .sub{
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        margin: 20px;
+    }
+
+    .btn{
+        padding: 12px 25px;
+        border-radius: 30px;
+        border: none;
+        background: #e63946;
+        color: white;
+        cursor: pointer;
+        font-size: 15px;
+        transition: 0.3s;
+    }
+
+    .btn:hover{
+        background: #c1121f;
+    }
+
+    .activity{
+        display: flex;
+        justify-content: space-around;
+        padding: 20px;
+        border-top: 1px solid #ddd;
+    }
+
+    .activity div{
+        text-align: center;
+    }
+
+    .activity h3{
+        color: #333;
+    }
+
+    .activity p{
+        color: gray;
+        font-size: 14px;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="bluebox">
+        <div class="photo">
+            <img src="rudra passport photo (1).jpg" alt="Profile Photo">
+        </div>
+    </div>
+
+    <div class="details">
+        <h2>Rudra Prabhakar Pradhan</h2>
+        <p>Coder & Gamer</p>
+    </div>
+
+    <div class="icons">
+        <div class="inner">📘</div>
+        <div class="inner">📸</div>
+        <div class="inner">🐦</div>
+        <div class="inner">💼</div>
+    </div>
+
+    <div class="sub">
+        <button class="btn">Subscribe</button>
+        <button class="btn">Message</button>
+    </div>
+
+    <div class="activity">
+        <div>
+            <h3>60.4K</h3>
+            <p>Likes</p>
+        </div>
+
+        <div>
+            <h3>69.9K</h3>
+            <p>Comments</p>
+        </div>
+
+        <div>
+            <h3>12.4K</h3>
+            <p>Shares</p>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
